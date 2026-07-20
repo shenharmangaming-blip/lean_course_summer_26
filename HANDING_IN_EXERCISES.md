@@ -39,7 +39,7 @@ replace `your-name` by your name.
    git commit -m "your-name, exercise sheet n"
    ```
 
-6. Push your branch:
+6. 
 
    ```bash
    git push --set-upstream origin HEAD
